@@ -286,7 +286,7 @@
         <net.lingala.zip4j.version>1.3.2</net.lingala.zip4j.version>
         <org.wso2.ciphertool.version>1.2.5</org.wso2.ciphertool.version>
         <commons.lang.version>2.6</commons.lang.version>
-        <mi.ls.version>0.24.0-wso2v70</mi.ls.version>
+        <mi.ls.version>4.2.4</mi.ls.version>
         <org.freemarker.version>2.3.31</org.freemarker.version>
     </properties>
 </project>
